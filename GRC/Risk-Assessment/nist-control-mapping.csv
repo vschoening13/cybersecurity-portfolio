@@ -1,1 +1,2 @@
 Finding ID,Audit Finding,NIST Control,Control Name,Why the Control Applies,Recommended Action
+F-001,Five former employees still have active Microsoft 365 accounts,AC-2,Account Management,Accounts were not disabled after employee separation,Establish and enforce an offboarding process to promptly disable accounts and revoke active sessions
