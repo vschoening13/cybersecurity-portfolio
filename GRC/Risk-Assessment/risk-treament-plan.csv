@@ -1,1 +1,2 @@
 Risk ID,Recommended Action,Responsible Department,Priority,Success Measurement,Status
+R-001,Implement FIDO2 security keys for Microsoft 365 accounts,IT Department,High,All eligible employees enrolled and authentication tested,Planned
