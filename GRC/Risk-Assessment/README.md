@@ -75,3 +75,13 @@ I learned that preventive controls help stop security incidents before they happ
 I learned that cybersecurity problems can have a much bigger impact on a business than just someone accessing a computer. A weak password could eventually lead to exposed customer information, financial losses, and damage to the company's reputation.
 
 I also learned that GRC involves identifying risks and recommending security measures to help protect the business.
+
+### Lesson 2 – Identifying Important Assets
+
+I identified employee laptops as an important company asset because they can provide access to company systems and sensitive information.
+
+If a laptop is lost or stolen, someone could potentially use it to access company accounts, email, files, or customer information.
+
+One security measure I would recommend is having IT use remote device management to lock or wipe a missing laptop when appropriate. IT should also disable the employee's account or revoke active sessions if there is a possibility that the account has been compromised.
+
+This helped me understand that protecting company equipment is also important for protecting the information and systems connected to it.
