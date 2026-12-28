@@ -203,3 +203,19 @@ The IT Department is responsible for implementing and evaluating technical secur
 The GRC analyst documents the risk assessment, evaluates the remaining exposure, and communicates recommendations to management.
 
 Management, or the formally designated risk owner, is responsible for approving risk acceptance and determining whether the residual risk falls within the organization's risk tolerance.
+
+### Measuring Security Control Effectiveness
+
+Security control implementation should be supported by testing and documented evidence. Employee enrollment alone does not demonstrate that FIDO2 authentication is operating effectively.
+
+For Sunshine Financial Services, the IT Department should verify that:
+
+- Eligible employees are enrolled in FIDO2 authentication.
+- Authentication successfully requires the registered security key.
+- Password-only access is restricted according to company policy.
+- Authentication logs are reviewed for failures and suspicious activity.
+- Exceptions and failed tests are documented and addressed.
+
+The GRC function should review the testing results and retain evidence to support the control effectiveness assessment.
+
+A control should not be considered effective solely because it has been deployed. Its operation and ability to meet the intended security objective must also be evaluated.
