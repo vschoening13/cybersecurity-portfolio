@@ -1,2 +1,3 @@
 Risk ID,Recommended Action,Responsible Department,Priority,Success Measurement,Status
 R-001,Implement FIDO2 security keys for Microsoft 365 accounts,IT Department,High,All eligible employees enrolled and authentication tested,Planned
+R-001,Configure Splunk alerts for repeated failed logins and unusual Microsoft 365 downloads,IT Department,High,Test alerts trigger for defined suspicious activity,Planned
