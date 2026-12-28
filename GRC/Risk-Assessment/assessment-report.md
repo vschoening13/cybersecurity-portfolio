@@ -144,3 +144,17 @@ Management should oversee remediation activities and ensure that identified risk
 This assessment demonstrates how selected NIST SP 800-53 Rev. 5 controls can be applied to identify security weaknesses, document risk, recommend corrective actions, and support ongoing security governance.
 
 **Assessment Status:** Simulated assessment completed. Remediation recommendations documented. Technical remediation and validation have not been performed against a real environment.
+
+### Finding F-001: Active Accounts for Former Employees
+
+**Condition:** Five former employees retained active Microsoft 365 accounts at the time of the simulated assessment.
+
+**Criteria:** NIST SP 800-53 Rev. 5, AC-2 — Account Management, addresses the management of organizational accounts throughout their lifecycle.
+
+**Cause:** The employee offboarding process may not consistently ensure that accounts are disabled when employment ends. Further investigation would be required to confirm the root cause.
+
+**Impact:** Active accounts belonging to former employees could permit unauthorized access to company email, files, and customer information.
+
+**Recommendation:** Establish and enforce a formal offboarding process requiring prompt account disablement and revocation of active sessions. Implement periodic account reviews to identify inactive or unauthorized accounts.
+
+**Validation:** Review Microsoft 365 account status and authentication logs. Verify that former employee accounts are disabled and that existing sessions have been revoked.
