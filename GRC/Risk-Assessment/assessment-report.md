@@ -94,3 +94,39 @@ The following activities were performed:
 - **Validation:** Review cloud access policies, available audit logs, and data-sharing configurations to verify unauthorized transfers are restricted.
 
 **Note:** Risk ratings are preliminary judgments for this simulated exercise. A real assessment would validate them using documented likelihood, impact, existing controls, and organizational risk criteria.
+
+### 4. Remediation Priorities and Management Action Plan
+
+The following corrective actions are recommended to address the four identified security deficiencies. Priorities are preliminary and should be confirmed by management based on business impact, likelihood, and available resources.
+
+| Finding | Priority | Recommended Action | Responsible Department |
+|---|---|---|---|
+| F-001 | High | Disable former employee accounts and revoke active sessions. Establish a formal offboarding procedure. | IT Department |
+| F-002 | High | Review user permissions and remove access that is not required for assigned job responsibilities. | IT Department |
+| F-003 | High | Enforce MFA for remote access and prioritize phishing-resistant authentication. | IT Department |
+| F-004 | High | Restrict unauthorized personal cloud storage and investigate the handling of customer records. | IT Department and Management |
+
+#### Management Oversight
+
+Management is responsible for overseeing remediation efforts, assigning resources, and ensuring that identified risks are addressed within approved timeframes.
+
+The IT Department is responsible for implementing technical corrective actions and providing evidence that security controls are operating as intended.
+
+The GRC function is responsible for tracking findings, monitoring remediation progress, reviewing supporting evidence, and communicating unresolved risks to management.
+
+#### Remediation Validation
+
+Corrective actions should not be considered complete solely because a configuration change or policy update has been implemented.
+
+Each finding must undergo validation to confirm that the corrective action addresses the identified deficiency.
+
+Validation activities may include:
+
+- Reviewing account status and authentication logs.
+- Testing user permissions.
+- Verifying MFA enforcement.
+- Reviewing cloud access restrictions and available audit evidence.
+
+Findings should remain open until remediation has been validated and supporting evidence has been documented.
+
+If remediation deadlines are missed, the issue should be escalated to the designated risk owner for review and a revised action plan.
