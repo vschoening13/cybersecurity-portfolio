@@ -229,3 +229,13 @@ This indicates that FIDO2 authentication is only partially effective because the
 The finding should be documented and assigned to IT for remediation. IT should investigate the configuration or enrollment issue, correct the weakness, and retest the affected accounts.
 
 The GRC function should track the remediation and retain testing evidence to verify that the control is operating as intended.
+
+### Remediation Validation and Finding Closure
+
+After IT corrects the FIDO2 enforcement issue, the control must be retested before the finding can be closed.
+
+The GRC function should verify that all 10 previously affected accounts now require the appropriate authentication factor. Authentication logs and test results should be reviewed as evidence of remediation.
+
+Once testing confirms that the weakness has been corrected, the control effectiveness assessment can be updated and the finding formally closed.
+
+Remediation should be supported by evidence rather than relying solely on confirmation from the IT Department.
