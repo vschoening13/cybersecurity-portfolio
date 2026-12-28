@@ -20,3 +20,33 @@ These findings indicate opportunities to strengthen account lifecycle management
 Recommended corrective actions include implementing a formal employee offboarding process, reviewing user permissions, requiring MFA for remote access, and establishing controls for external cloud storage.
 
 The assessment uses selected NIST SP 800-53 Rev. 5 controls to organize and evaluate the identified deficiencies. Management should oversee remediation, while the IT Department implements technical corrective actions. Findings should remain open until remediation has been tested and supporting evidence has been documented.
+
+### 2. Assessment Scope and Methodology
+
+#### Assessment Scope
+
+The simulated assessment focused on selected security practices at Sunshine Financial Services, a fictional organization with 30 employees.
+
+The review included the following areas:
+
+- Microsoft 365 account management and employee offboarding.
+- User permissions and access to customer payment records.
+- Remote access security and multifactor authentication.
+- Employee use of external systems and personal cloud storage.
+
+The assessment focused on identifying weaknesses that could affect the confidentiality, integrity, and availability of organizational information.
+
+#### Assessment Methodology
+
+The assessment used a scenario-based review approach to identify security deficiencies and evaluate their potential impact.
+
+The following activities were performed:
+
+1. Reviewed simulated audit findings and identified affected assets.
+2. Identified relevant threats and vulnerabilities.
+3. Mapped findings to applicable NIST SP 800-53 Rev. 5 controls.
+4. Evaluated potential security and business impacts.
+5. Developed recommended corrective actions.
+6. Identified validation steps and evidence needed to verify remediation.
+
+**Assessment Limitation:** This was a simulated portfolio exercise. No actual Sunshine Financial Services systems, employee accounts, or customer records were accessed or tested. Findings and scenarios were developed for educational purposes.
