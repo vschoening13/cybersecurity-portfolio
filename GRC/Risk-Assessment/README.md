@@ -34,7 +34,3 @@ In Progress
 ## Disclaimer
 
 This is a simulated educational project. No real company systems or customer information were accessed.
-
-## Disclaimer
-
-This is a simulated educational project. No real company systems or customer information were accessed.
