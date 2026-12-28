@@ -1,2 +1,2 @@
 Finding ID,Risk ID,Control Tested,Test Objective,Test Result,Finding Description,Severity,Assigned Department,Remediation Status,Retest Status
-F-001,R-001,FIDO2 MFA,Verify that all applicable Microsoft 365 accounts require FIDO2 authentication,Failed,10 employee accounts allowed access without the required second authentication factor,High,IT Department,Open,Pending
+F-003,R-001,FIDO2 MFA,Verify that all applicable Microsoft 365 accounts require FIDO2 authentication,Failed,10 employee accounts allowed access without the required second authentication factor,High,IT Department,Open,Pending
