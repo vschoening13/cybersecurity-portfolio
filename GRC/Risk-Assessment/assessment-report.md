@@ -156,28 +156,3 @@ Management should oversee remediation activities and ensure that identified risk
 This assessment demonstrates how selected NIST SP 800-53 Rev. 5 controls can be applied to identify security weaknesses, document risk, recommend corrective actions, and support ongoing security governance.
 
 **Assessment Status:** Simulated assessment completed. Remediation recommendations documented. Technical remediation and validation have not been performed against a real environment.
-
-### F-001: Active Accounts for Former Employees
-
-Five former employees retained active Microsoft 365 accounts after leaving Sunshine Financial Services.
-- NIST Control: AC-2 — Account Management
-- Condition: Five former employees still had active Microsoft 365 accounts.
-- Criteria: Accounts must be managed throughout their lifecycle, including disabling them when employees leave.
-- Cause: The offboarding process may not consistently disable accounts.
-- Impact: Former employees could potentially access company email, files, and customer information.
-- Recommendation: Establish a formal offboarding process to promptly disable accounts and revoke active sessions.
-- Validation: Review account status and authentication logs to verify accounts are disabled and sessions revoked.
-
-#### Finding F-002: Excessive Access to Customer Payment Records
-
-**Condition:** Twelve employees had access to customer payment records beyond their documented job responsibilities.
-
-**Criteria:** NIST SP 800-53 Rev. 5, AC-6 — Least Privilege, requires organizations to limit access to the minimum necessary to perform assigned duties.
-
-**Cause:** User permissions may not have been consistently reviewed or adjusted when employee responsibilities changed. Further investigation is required to confirm the root cause.
-
-**Impact:** Excessive permissions increase the risk of unauthorized viewing, modification, or disclosure of sensitive customer payment information.
-
-**Recommendation:** Conduct a formal access review, remove unnecessary permissions, and establish periodic access recertification to ensure access remains aligned with job responsibilities.
-
-**Validation:** Review updated permissions and test user access to confirm that only authorized employees can access customer payment records.
