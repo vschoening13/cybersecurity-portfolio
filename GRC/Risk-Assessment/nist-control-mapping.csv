@@ -1,3 +1,4 @@
 Finding ID,Audit Finding,NIST Control,Control Name,Why the Control Applies,Recommended Action
 F-001,Five former employees still have active Microsoft 365 accounts,AC-2,Account Management,Accounts were not disabled after employee separation,Establish and enforce an offboarding process to promptly disable accounts and revoke active sessions
 F-002,Twelve employees have excessive access to customer payment records,AC-6,Least Privilege,Employees have access beyond what is necessary for their job responsibilities,Review user permissions and restrict access to employees with an approved business need
+F-003,Remote access to company systems is permitted without MFA,AC-17,Remote Access,Remote connections lack a required additional authentication factor,Require MFA for all remote access and prioritize phishing-resistant authentication such as FIDO2
