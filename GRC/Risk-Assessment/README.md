@@ -219,3 +219,13 @@ For Sunshine Financial Services, the IT Department should verify that:
 The GRC function should review the testing results and retain evidence to support the control effectiveness assessment.
 
 A control should not be considered effective solely because it has been deployed. Its operation and ability to meet the intended security objective must also be evaluated.
+
+### Control Testing and Identifying Deficiencies
+
+During a simulated control assessment, IT identified that 10 employees could access Microsoft 365 without completing the required second authentication factor.
+
+This indicates that FIDO2 authentication is only partially effective because the control is not consistently enforced across all applicable accounts.
+
+The finding should be documented and assigned to IT for remediation. IT should investigate the configuration or enrollment issue, correct the weakness, and retest the affected accounts.
+
+The GRC function should track the remediation and retain testing evidence to verify that the control is operating as intended.
