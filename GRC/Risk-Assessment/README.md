@@ -249,3 +249,16 @@ The escalation should include the reason for the delay, the potential business i
 A revised remediation timeline should be established, along with any temporary security measures needed to reduce risk while the issue remains open.
 
 Management is responsible for addressing accountability and determining whether additional action is necessary. The GRC function should continue tracking the finding until remediation has been tested and verified.
+
+### Compensating Controls and Temporary Risk Reduction
+
+When a required security control cannot be fully enforced immediately, an organization should implement compensating controls to reduce exposure while permanent remediation is underway.
+
+For the simulated FIDO2 MFA deficiency, potential temporary measures include:
+
+- Enforcing authenticator-app MFA for affected accounts until FIDO2 enrollment and enforcement are completed.
+- Requiring long, unique passwords and blocking known-compromised credentials.
+- Restricting access to sensitive resources and limiting user permissions based on job responsibilities.
+- Increasing monitoring of authentication activity and unusual account behavior.
+
+These measures reduce risk but do not provide the same phishing resistance as properly enforced FIDO2 authentication. The deficiency should remain open until the permanent control is implemented, tested, and verified.
