@@ -239,3 +239,13 @@ The GRC function should verify that all 10 previously affected accounts now requ
 Once testing confirms that the weakness has been corrected, the control effectiveness assessment can be updated and the finding formally closed.
 
 Remediation should be supported by evidence rather than relying solely on confirmation from the IT Department.
+
+### Remediation Tracking and Escalation
+
+If the IT Department fails to remediate a security control deficiency within the approved timeframe, the GRC function should document the missed deadline and escalate the issue to the designated risk owner and management.
+
+The escalation should include the reason for the delay, the potential business impact, and the continued exposure created by the unresolved finding.
+
+A revised remediation timeline should be established, along with any temporary security measures needed to reduce risk while the issue remains open.
+
+Management is responsible for addressing accountability and determining whether additional action is necessary. The GRC function should continue tracking the finding until remediation has been tested and verified.
