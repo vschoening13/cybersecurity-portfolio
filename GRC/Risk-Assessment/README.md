@@ -85,3 +85,13 @@ If a laptop is lost or stolen, someone could potentially use it to access compan
 One security measure I would recommend is having IT use remote device management to lock or wipe a missing laptop when appropriate. IT should also disable the employee's account or revoke active sessions if there is a possibility that the account has been compromised.
 
 This helped me understand that protecting company equipment is also important for protecting the information and systems connected to it.
+
+### Asset Ownership and Accountability
+
+I believe the business owner should make sure there is a clear structure for protecting customer financial information. The owner cannot handle every security responsibility personally, so tasks need to be delegated to the appropriate people or departments.
+
+For example, IT can manage technical security measures such as access controls, MFA, and device protection. Employees are responsible for following company security policies and protecting their accounts.
+
+Management should make sure responsibilities are assigned and that someone is accountable for the overall protection of company information.
+
+I learned that delegating responsibilities does not mean giving up accountability.
