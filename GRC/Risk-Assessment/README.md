@@ -276,3 +276,18 @@ For the simulated FIDO2 MFA finding, the GRC analyst should request and review:
 - Documentation of exceptions and unresolved deficiencies.
 
 The GRC analyst evaluates the evidence, documents the validation results, and recommends closure when the control meets its security objective. Final approval follows the organization's established finding-closure and risk-acceptance procedures.
+
+### NIST SP 800-53 Access Control — Account Management and Least Privilege
+
+The simulated assessment of Sunshine Financial Services identified the importance of managing employee access throughout the account lifecycle.
+
+Account management practices should include:
+- Creating accounts through an authorized process.
+- Reviewing and modifying permissions when employees change roles.
+- Disabling accounts promptly when employment ends.
+- Revoking active sessions and reviewing associated access.
+- Maintaining evidence of account changes and approvals.
+
+The principle of least privilege (AC-6) requires users to receive only the access necessary to perform their assigned responsibilities.
+
+For example, when an employee transfers from Finance to Marketing, access to customer payment information should be removed unless a documented business need justifies continued access.
