@@ -262,3 +262,17 @@ For the simulated FIDO2 MFA deficiency, potential temporary measures include:
 - Increasing monitoring of authentication activity and unusual account behavior.
 
 These measures reduce risk but do not provide the same phishing resistance as properly enforced FIDO2 authentication. The deficiency should remain open until the permanent control is implemented, tested, and verified.
+
+### Evidence Collection and Finding Closure
+
+Control remediation must be supported by objective evidence before a security finding can be closed. Verbal confirmation from an IT department is not sufficient to demonstrate that a security control is operating effectively.
+
+For the simulated FIDO2 MFA finding, the GRC analyst should request and review:
+
+- Authentication policy configuration demonstrating FIDO2 enforcement.
+- User enrollment records confirming all affected accounts are enrolled.
+- Authentication logs showing successful FIDO2 authentication.
+- Test results demonstrating that access requirements are enforced.
+- Documentation of exceptions and unresolved deficiencies.
+
+The GRC analyst evaluates the evidence, documents the validation results, and recommends closure when the control meets its security objective. Final approval follows the organization's established finding-closure and risk-acceptance procedures.
