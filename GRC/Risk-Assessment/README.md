@@ -291,3 +291,20 @@ Account management practices should include:
 The principle of least privilege (AC-6) requires users to receive only the access necessary to perform their assigned responsibilities.
 
 For example, when an employee transfers from Finance to Marketing, access to customer payment information should be removed unless a documented business need justifies continued access.
+
+### Access Review and Least Privilege Assessment
+
+During a simulated access review at Sunshine Financial Services, 12 employees were identified as having permissions beyond their documented job requirements for customer payment information.
+
+The finding represents a potential violation of the principle of least privilege (NIST SP 800-53 Rev. 5, AC-6).
+
+Recommended actions include:
+
+- Document affected accounts and excessive permissions.
+- Assess the sensitivity of accessible information and potential business impact.
+- Coordinate with IT and management to determine appropriate access levels.
+- Obtain approval for permission changes.
+- Retest access to verify that unnecessary permissions have been removed.
+- Retain evidence of remediation and validation.
+
+The GRC analyst documents the deficiency, evaluates risk, tracks corrective actions, and validates remediation evidence.
