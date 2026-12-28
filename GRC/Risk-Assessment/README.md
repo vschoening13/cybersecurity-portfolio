@@ -95,3 +95,13 @@ For example, IT can manage technical security measures such as access controls, 
 Management should make sure responsibilities are assigned and that someone is accountable for the overall protection of company information.
 
 I learned that delegating responsibilities does not mean giving up accountability.
+
+### Responding to a Lost or Stolen Company Laptop
+
+If an employee reports that their company laptop has been stolen, IT should respond as quickly as possible.
+
+The company should report the incident, revoke access to company accounts if necessary, and use remote device-management tools to lock or wipe the laptop when appropriate.
+
+The company should also investigate whether sensitive customer information or other company data may have been exposed.
+
+I learned that protecting an asset also means having a plan for what to do when that asset is lost, stolen, or compromised.
