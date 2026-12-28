@@ -14,14 +14,16 @@ Sunshine Financial Services
 - Customer financial information
 - Cloud-based business applications
 
-## Project Objectives
+## What I'm Trying to Accomplish
 
-1. Identify critical business assets.
-2. Identify cybersecurity threats and vulnerabilities.
-3. Evaluate likelihood and impact.
-4. Determine overall risk levels.
-5. Recommend security controls.
-6. Map recommendations to NIST CSF 2.0.
+For this project, I'm learning how to:
+
+- Identify the important assets a company needs to protect.
+- Understand common cybersecurity threats and weaknesses.
+- Determine which risks could have the biggest impact on the business.
+- Assign risk levels based on likelihood and impact.
+- Recommend security measures to reduce those risks.
+- Use the NIST Cybersecurity Framework to help guide my assessment.
 
 ## Framework
 
