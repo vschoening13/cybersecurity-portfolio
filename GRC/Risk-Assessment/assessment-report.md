@@ -65,33 +65,45 @@ The following activities were performed:
 
 #### Finding F-002: Excessive Access to Customer Payment Records
 
-- **Risk Rating:** High
-- **Affected Asset:** Customer Payment Information
-- **NIST Control:** AC-6 — Least Privilege
-- **Observation:** Twelve employees had access to customer payment records beyond their documented job responsibilities.
-- **Risk:** Excessive permissions increase the possibility of unauthorized viewing, modification, or disclosure of sensitive customer information.
-- **Recommendation:** Conduct an access review and restrict permissions to employees with an approved business need.
-- **Validation:** Review updated permissions and test access to confirm employees can only access records required for their roles.
+**Condition:** Twelve employees had access to customer payment records beyond their documented job responsibilities.
 
-#### Finding F-003: Remote Access Without MFA
+**Criteria:** NIST SP 800-53 Rev. 5, AC-6 — Least Privilege, requires organizations to limit access to the minimum necessary to perform assigned duties.
 
-- **Risk Rating:** High
-- **Affected Asset:** Microsoft 365 Accounts and Company Systems
-- **NIST Control:** AC-17 — Remote Access
-- **Observation:** Remote access to company systems was permitted without multifactor authentication.
-- **Risk:** Stolen or compromised credentials could be used to gain unauthorized access to company resources.
-- **Recommendation:** Require MFA for remote access, prioritizing phishing-resistant authentication such as FIDO2.
-- **Validation:** Test remote authentication and review configuration settings and sign-in logs to verify MFA enforcement.
+**Cause:** User permissions may not have been consistently reviewed or adjusted when employee responsibilities changed. Further investigation is required to confirm the root cause.
+
+**Impact:** Excessive permissions increase the risk of unauthorized viewing, modification, or disclosure of sensitive customer payment information.
+
+**Recommendation:** Conduct a formal access review, remove unnecessary permissions, and establish periodic access recertification to ensure access remains aligned with job responsibilities.
+
+**Validation:** Review updated permissions and test user access to confirm that only authorized employees can access customer payment records.
+
+#### Finding F-003: Remote Access Without Multifactor Authentication
+
+**Condition:** Remote access to company systems was permitted without requiring multifactor authentication (MFA).
+
+**Criteria:** NIST SP 800-53 Rev. 5, AC-17 — Remote Access, addresses the security requirements for controlling and monitoring remote connections to organizational systems.
+
+**Cause:** Remote access authentication settings may not have been configured to enforce MFA consistently. Further investigation is required to confirm the configuration gap.
+
+**Impact:** Stolen or compromised employee credentials could be used to gain unauthorized remote access to company systems, potentially exposing sensitive business and customer information.
+
+**Recommendation:** Require MFA for remote access and prioritize phishing-resistant authentication, such as FIDO2 security keys, where supported. Review remote access policies and authentication configurations.
+
+**Validation:** Test remote sign-ins and review authentication logs and configuration settings to confirm that MFA is consistently enforced.
 
 #### Finding F-004: Unauthorized Use of Personal Cloud Storage
 
-- **Risk Rating:** High
-- **Affected Asset:** Customer Records
-- **NIST Control:** AC-20 — Use of External Systems
-- **Observation:** Customer records were uploaded to an employee's personal cloud storage account.
-- **Risk:** Transferring customer information to an unauthorized external system could expose sensitive data outside organizational security controls.
-- **Recommendation:** Restrict unauthorized external cloud storage and establish approved methods for handling and sharing customer information.
-- **Validation:** Review cloud access policies, available audit logs, and data-sharing configurations to verify unauthorized transfers are restricted.
+**Condition:** An employee uploaded customer records to a personal cloud storage account that was not authorized or managed by the organization.
+
+**Criteria:** NIST SP 800-53 Rev. 5, AC-20 — Use of External Systems, addresses organizational requirements for using external systems to access, process, or store organizational information.
+
+**Cause:** Organizational restrictions on external cloud storage may not have been adequately communicated or technically enforced. Further investigation is required to confirm the root cause.
+
+**Impact:** Customer information stored outside approved organizational systems could be exposed to unauthorized individuals, resulting in potential data disclosure, privacy concerns, and reputational damage.
+
+**Recommendation:** Restrict unauthorized personal cloud storage, establish approved methods for handling and sharing customer information, and investigate the uploaded records to determine whether sensitive information was exposed.
+
+**Validation:** Review cloud access policies, available audit logs, and data-sharing configurations. Verify that unauthorized external storage is restricted and that appropriate remediation has been completed.
 
 **Note:** Risk ratings are preliminary judgments for this simulated exercise. A real assessment would validate them using documented likelihood, impact, existing controls, and organizational risk criteria.
 
@@ -145,16 +157,27 @@ This assessment demonstrates how selected NIST SP 800-53 Rev. 5 controls can be 
 
 **Assessment Status:** Simulated assessment completed. Remediation recommendations documented. Technical remediation and validation have not been performed against a real environment.
 
-### Finding F-001: Active Accounts for Former Employees
+### F-001: Active Accounts for Former Employees
 
-**Condition:** Five former employees retained active Microsoft 365 accounts at the time of the simulated assessment.
+Five former employees retained active Microsoft 365 accounts after leaving Sunshine Financial Services.
+- NIST Control: AC-2 — Account Management
+- Condition: Five former employees still had active Microsoft 365 accounts.
+- Criteria: Accounts must be managed throughout their lifecycle, including disabling them when employees leave.
+- Cause: The offboarding process may not consistently disable accounts.
+- Impact: Former employees could potentially access company email, files, and customer information.
+- Recommendation: Establish a formal offboarding process to promptly disable accounts and revoke active sessions.
+- Validation: Review account status and authentication logs to verify accounts are disabled and sessions revoked.
 
-**Criteria:** NIST SP 800-53 Rev. 5, AC-2 — Account Management, addresses the management of organizational accounts throughout their lifecycle.
+#### Finding F-002: Excessive Access to Customer Payment Records
 
-**Cause:** The employee offboarding process may not consistently ensure that accounts are disabled when employment ends. Further investigation would be required to confirm the root cause.
+**Condition:** Twelve employees had access to customer payment records beyond their documented job responsibilities.
 
-**Impact:** Active accounts belonging to former employees could permit unauthorized access to company email, files, and customer information.
+**Criteria:** NIST SP 800-53 Rev. 5, AC-6 — Least Privilege, requires organizations to limit access to the minimum necessary to perform assigned duties.
 
-**Recommendation:** Establish and enforce a formal offboarding process requiring prompt account disablement and revocation of active sessions. Implement periodic account reviews to identify inactive or unauthorized accounts.
+**Cause:** User permissions may not have been consistently reviewed or adjusted when employee responsibilities changed. Further investigation is required to confirm the root cause.
 
-**Validation:** Review Microsoft 365 account status and authentication logs. Verify that former employee accounts are disabled and that existing sessions have been revoked.
+**Impact:** Excessive permissions increase the risk of unauthorized viewing, modification, or disclosure of sensitive customer payment information.
+
+**Recommendation:** Conduct a formal access review, remove unnecessary permissions, and establish periodic access recertification to ensure access remains aligned with job responsibilities.
+
+**Validation:** Review updated permissions and test user access to confirm that only authorized employees can access customer payment records.
