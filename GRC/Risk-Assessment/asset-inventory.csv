@@ -1,1 +1,6 @@
-
+Asset Name,Asset Type,Description,Owner,Classification
+Company Laptops,Hardware,Employee work computers,IT Department,Confidential
+Credit Card Information,Data,Customer payment information,Finance Department,Restricted
+Company Vehicles,Physical Asset,Company-owned vehicles,Management,Internal
+Microsoft 365 Accounts,Account,Access to company email and files,IT Department,Confidential
+Employee Phones,Hardware,Phones used for company work,IT Department,Confidential
