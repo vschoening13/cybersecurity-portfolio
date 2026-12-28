@@ -139,3 +139,11 @@ Some ways the company could reduce this risk include:
 - Give IT the ability to remotely lock or wipe lost devices.
 
 I learned that reducing risk means looking at both the likelihood of an incident happening and the impact it could have on the business.
+
+### How Security Controls Affect Risk Priority
+
+At first, I considered a lost company laptop the highest risk because it could expose sensitive customer information.
+
+After considering full-disk encryption, I realized that the stolen Microsoft 365 password could become the higher priority. An attacker with a stolen password may be able to access company email, files, and customer information stored in the cloud.
+
+This taught me that security controls can reduce certain risks, but they do not eliminate every risk. A company needs to look at what protections are already in place before deciding which risk needs attention first.
