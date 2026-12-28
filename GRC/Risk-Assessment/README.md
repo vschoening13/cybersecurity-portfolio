@@ -147,3 +147,59 @@ At first, I considered a lost company laptop the highest risk because it could e
 After considering full-disk encryption, I realized that the stolen Microsoft 365 password could become the higher priority. An attacker with a stolen password may be able to access company email, files, and customer information stored in the cloud.
 
 This taught me that security controls can reduce certain risks, but they do not eliminate every risk. A company needs to look at what protections are already in place before deciding which risk needs attention first.
+
+Containment means taking immediate steps to limit damage and prevent an incident from spreading or continuing.
+
+### Using SIEM to Detect Suspicious Activity
+
+I learned that a SIEM (Security Information and Event Management) system helps companies monitor activity across their systems and identify suspicious behavior.
+
+For example, if an employee normally downloads a few files each day but suddenly downloads 2,000 customer records, this could be a sign of suspicious activity.
+
+A SIEM tool such as Splunk can collect and analyze system logs and generate alerts when activity matches configured detection rules.
+
+This could help Sunshine Financial Services identify unusual downloads, investigate possible data theft, and respond before more information is exposed.
+
+**What I learned:** Security teams need to monitor activity, not just protect accounts with passwords and MFA. Detecting unusual behavior is another important part of protecting company information.
+
+### Phishing-Resistant Authentication
+
+During this exercise, I examined how stolen employee credentials could lead to unauthorized access to Microsoft 365 and sensitive customer information.
+
+Traditional passwords and SMS verification provide some protection, but they can still be vulnerable to phishing and other credential-based attacks.
+
+For an organization such as Sunshine Financial Services, phishing-resistant multi-factor authentication (MFA), such as FIDO2 security keys, provides stronger protection against credential theft.
+
+This control helps reduce the likelihood of unauthorized account access and protects sensitive customer financial information.
+
+A successful account compromise could expose customer records and result in financial fraud, regulatory consequences, reputational damage, and loss of customer trust.
+
+### Risk Treatment and Security Control Justification
+
+Sunshine Financial Services should maintain phishing-resistant MFA using FIDO2 security keys rather than reverting to password-only or SMS-based authentication.
+
+Although employees may find security keys less convenient, protecting customer financial information must remain a priority. Weakening authentication requirements could increase the likelihood of unauthorized access to company systems and sensitive customer records.
+
+A successful account compromise could result in financial losses, regulatory consequences, reputational damage, and loss of customer trust.
+
+Implementing FIDO2 does not eliminate the risk of account compromise, but it significantly strengthens the company's authentication security and reduces exposure to credential-based attacks.
+
+### Risk Acceptance and Management Accountability
+
+If management decides not to implement FIDO2 authentication, the decision should be formally documented as a risk acceptance.
+
+The GRC analyst should communicate the potential consequences of this decision, including unauthorized account access, exposure of sensitive customer information, financial losses, and reputational damage.
+
+Management must formally approve the risk acceptance, with a designated risk owner responsible for the decision. The risk should remain documented in the risk register and be reviewed periodically to determine whether additional security controls are necessary.
+
+Alternative security measures, such as authenticator-based MFA, access restrictions, and SIEM monitoring, should also be considered to reduce the remaining exposure.
+
+Risk acceptance does not eliminate the risk. It establishes that management understands and formally accepts the potential consequences.
+
+### Risk Ownership and Approval
+
+The IT Department is responsible for implementing and evaluating technical security controls and providing input on their effectiveness.
+
+The GRC analyst documents the risk assessment, evaluates the remaining exposure, and communicates recommendations to management.
+
+Management, or the formally designated risk owner, is responsible for approving risk acceptance and determining whether the residual risk falls within the organization's risk tolerance.
