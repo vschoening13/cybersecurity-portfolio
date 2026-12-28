@@ -36,3 +36,42 @@ In Progress
 ## Disclaimer
 
 This is a simulated educational project. No real company systems or customer information were accessed.
+
+## Lesson 1 – Understanding Risk, Threats, and Vulnerabilities
+
+### What I Learned
+
+In this lesson, I learned the difference between a threat, a vulnerability, and a risk.
+
+- **Threat:** Something that could cause harm, such as a cybercriminal.
+- **Vulnerability:** A weakness an attacker could take advantage of, such as a weak employee password.
+- **Risk:** The possibility that a threat could exploit a vulnerability and cause harm to the business.
+
+### Example: Sunshine Financial Services
+
+A weak employee password could allow a cybercriminal to access a company account and potentially obtain sensitive customer information.
+
+An attacker could also use malicious software (malware) to collect information without the company immediately detecting it. Stolen customer information could be sold or shared online and potentially used for identity theft or fraud.
+
+This could cause financial losses, damage the company's reputation, and make customers lose trust in the business.
+
+### Recommended Security Controls
+
+To reduce this risk, I would recommend:
+
+1. Require employees to use long, unique passwords that are difficult to guess.
+2. Enable multi-factor authentication (MFA) for company accounts, especially email and Microsoft 365.
+3. Require password changes when there is evidence that a password has been compromised.
+4. Provide employees with security awareness training.
+
+### Understanding Preventive Controls
+
+MFA is an example of a preventive security control. If an attacker obtains an employee's password but cannot complete the second verification step, access can be denied.
+
+I learned that preventive controls help stop security incidents before they happen.
+
+### What I Took Away From This Lesson
+
+I learned that cybersecurity problems can have a much bigger impact on a business than just someone accessing a computer. A weak password could eventually lead to exposed customer information, financial losses, and damage to the company's reputation.
+
+I also learned that GRC involves identifying risks and recommending security measures to help protect the business.
