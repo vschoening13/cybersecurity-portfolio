@@ -105,3 +105,37 @@ The company should report the incident, revoke access to company accounts if nec
 The company should also investigate whether sensitive customer information or other company data may have been exposed.
 
 I learned that protecting an asset also means having a plan for what to do when that asset is lost, stolen, or compromised.
+
+## Lesson 3 – Identifying and Prioritizing Risk
+
+### Understanding Risk
+
+For this exercise, I looked at three situations that could affect Sunshine Financial Services:
+
+- An employee loses a company laptop containing customer information.
+- A cybercriminal gains access to a Microsoft 365 account using a stolen password.
+- A company vehicle is stolen.
+
+I chose the lost laptop as a serious cybersecurity risk because sensitive customer information could potentially be exposed. This could lead to financial fraud, damage to the company's reputation, and financial losses for both the company and its customers.
+
+### Risk Scoring
+
+I used a simple scale of 1 to 3 to evaluate the risk.
+
+**Scenario:** An employee loses a laptop containing unencrypted customer financial information.
+
+- **Likelihood: 2 – Medium.** Employees regularly take laptops outside the office, including public places such as coffee shops. This creates opportunities for devices to be lost or stolen.
+- **Impact: 3 – High.** If the laptop is stolen, someone could potentially access sensitive customer information, leading to fraud and financial or reputational damage.
+
+**Risk Score: 2 × 3 = 6 (out of 9).**
+
+### Risk Reduction Recommendations
+
+Some ways the company could reduce this risk include:
+
+- Employees should never leave company laptops unattended in public places.
+- Use full-disk encryption to protect information stored on laptops.
+- Require multi-factor authentication to protect company accounts.
+- Give IT the ability to remotely lock or wipe lost devices.
+
+I learned that reducing risk means looking at both the likelihood of an incident happening and the impact it could have on the business.
