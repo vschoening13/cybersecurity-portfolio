@@ -4,3 +4,4 @@ R-001,Configure Splunk alerts for repeated failed logins and unusual Microsoft 3
 R-001,Review Microsoft 365 user permissions and remove unnecessary access,IT Department,High,User permissions reviewed and unauthorized access removed,Planned
 R-002,Apply least privilege to customer payment records and conduct periodic access reviews,IT Department,High,Only authorized employees retain access to payment records,Planned
 R-003,Require phishing-resistant MFA for remote access and restrict access to approved managed devices,IT Department,High,Remote access requires MFA and approved devices are verified,Planned
+R-004,Restrict unauthorized personal cloud storage and investigate potential customer data exposure,IT Department,High,Personal cloud uploads are blocked or controlled and suspected data exposure is investigated,Planned
